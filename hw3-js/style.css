@@ -1,0 +1,46 @@
+@import url('https://fonts.googleapis.com/css2?family=Arimo:ital,wght@0,400..700;1,400..700&display=swap');
+* {
+    box-sizing: border-box;
+}
+body{
+    font-family: "Arimo", sans-serif;
+}
+.users-box {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    width: 800px;
+    margin: 0 auto;
+}
+
+.user-block {
+    background-color: black;
+    border: 2px solid lightpink;
+    border-radius: 15px;
+    padding: 20px;
+}
+
+.user-block h2 {
+    font-size: 28px;
+    color: white;
+    margin-bottom: 8px;
+}
+.user-block h3 {
+    font-size: 20px;
+    color: grey;
+    margin-bottom: 10px;
+}
+
+.address-block {
+    background-color: lightpink;
+    padding: 10px 14px;
+    border-radius: 4px;
+}
+
+.address-block p {
+    font-size: 16px;
+    color: black;
+    font-weight: bold;
+}
+
+
